@@ -1,0 +1,18 @@
+risk_threshold: 0.75
+ensemble_weights:
+  anomaly: 0.4
+  graph: 0.3
+  calibrator: 0.3
+
+rules_baseline:
+  amount_threshold: 10000
+  daily_tx_count_threshold: 15
+  high_risk_country_multiplier: 1.5
+
+drift:
+  psi_threshold: 0.2
+
+dp_sanity:
+  noise_scale: 0.05
+  stability_threshold: 0.08
+
